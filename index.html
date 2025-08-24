@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scissor Seven FanPage</title>
+  <link rel="stylesheet" href="css/semantic.min.css">
+  <script src="js/jquery.min.js"></script>
+  <script src="js/semantic.min.js"></script>
+  <style>
+    body {
+      background-color: #1a1a1a;
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(to right, rgba(58, 12, 163, 0.7), rgba(114, 9, 183, 0.7)),
+        url("img/index/galeria1.jpg") center/cover no-repeat;
+      padding: 6em 1em;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 0.5em;
+    }
+
+    .hero p {
+      font-size: 1.5em;
+    }
+
+    .hero .ui.button {
+      margin-top: 1em;
+      transition: all 0.3s ease;
+    }
+
+    .hero .ui.button:hover {
+      background-color: #ff4d6d !important;
+      transform: scale(1.05);
+    }
+
+    .ui.inverted.menu {
+      background: #0f0f0f;
+    }
+
+    section {
+      padding: 4em 1em;
+    }
+
+    footer {
+      background: #111;
+      padding: 2em;
+      text-align: center;
+      color: #aaa;
+      margin-top: 2em;
+    }
+
+    .ui.card,
+    .ui.segment {
+      transition: all 0.3s ease;
+    }
+
+    .ui.card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(255, 0, 100, 0.6);
+    }
+
+    .ui.segment:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .ui.cards .card img {
+      transition: transform 0.3s ease;
+    }
+
+    .ui.cards .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .ui.cards .card img,
+    .ui.four.cards .card img,
+    .ui.three.cards .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+
+    h2.ui.header,
+    h3 {
+      color: white !important;
+    }
+
+    textarea,
+    input {
+      background-color: #2a2a2a !important;
+      color: #ffffff !important;
+      border: 1px solid #7209b7 !important;
+    }
+
+    textarea::placeholder,
+    input::placeholder {
+      color: #aaa !important;
+    }
+
+    label {
+      color: white !important;
+    }
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2em;
+      }
+
+      .hero p {
+        font-size: 1.2em;
+      }
+
+      .ui.form .two.fields {
+        flex-direction: column !important;
+      }
+
+      .ui.form .two.fields .field {
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Menú -->
+  <div class="ui inverted stackable menu">
+    <div class="ui container">
+      <a class="header item" href="#inicio">Scissor Seven</a>
+      <a class="item" href="#inicio">Inicio</a>
+      <a class="item" href="#personajes">Personajes</a>
+      <a class="item" href="#temporadas">Temporadas</a>
+      <a class="item" href="#galeria">Galería</a>
+      <a class="item" href="#contacto">Contacto</a>
+    </div>
+  </div>
+
+  <div class="hero" id="inicio">
+    <h1>Scissor Seven</h1>
+    <p>El barbero asesino más torpe pero con gran corazón</p>
+    <a href="https://scissorseven.fandom.com/wiki/Seven" target="_blank" class="ui huge red button">Explorar</a>
+  </div>
+
+  <!-- Personajes -->
+  <section id="personajes" class="ui container">
+    <h2 class="ui header">Personajes</h2>
+    <div class="ui three stackable doubling cards">
+      <div class="card">
+        <div class="image">
+          <img src="img/index/sevenxd.jpg" alt="Seven">
+        </div>
+        <div class="content">
+          <div class="header">Seven</div>
+          <div class="description">Barbero y asesino con poderes telequinéticos.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img src="img/index/Thirteen_vr2.webp" alt="Thirteen">
+        </div>
+        <div class="content">
+          <div class="header">Thirteen</div>
+          <div class="description">Una asesina fría, con un pasado misterioso.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img src="img/index/Dai_Bo.JPG.webp" alt="Rey Pollo">
+        </div>
+        <div class="content">
+          <div class="header">Rey Pollo</div>
+          <div class="description">El legendario Rey Pollo, aliado inseparable de Seven.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Temporadas -->
+  <section id="temporadas" class="ui container">
+    <h2 class="ui header">Temporadas</h2>
+    <div class="ui four doubling stackable cards">
+      <div class="card">
+        <div class="image">
+          <img src="img/index/temporada1.webp" alt="Temporada 1">
+        </div>
+        <div class="content">
+          <div class="header">Temporada 1</div>
+          <div class="description">La historia comienza con Seven intentando ser un asesino a sueldo.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img src="img/index/temporada2.webp" alt="Temporada 2">
+        </div>
+        <div class="content">
+          <div class="header">Temporada 2</div>
+          <div class="description">Más enemigos aparecen y los secretos de Seven salen a la luz.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img src="img/index/temporada3.webp" alt="Temporada 3">
+        </div>
+        <div class="content">
+          <div class="header">Temporada 3</div>
+          <div class="description">Se revelan los orígenes de Seven y su verdadero poder.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="image">
+          <img src="img/index/temporada4.webp" alt="Temporada 4">
+        </div>
+        <div class="content">
+          <div class="header">Temporada 4</div>
+          <div class="description">Conflictos más grandes entre clanes y recuerdos perdidos.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="ui container">
+    <h2 class="ui header">Galería</h2>
+    <div class="ui four doubling stackable cards">
+      <div class="card">
+        <div class="image"><img src="img/index/galeria1.jpg" alt="Galería 1"></div>
+      </div>
+      <div class="card">
+        <div class="image"><img src="img/index/geleria2.png" alt="Galería 2"></div>
+      </div>
+      <div class="card">
+        <div class="image"><img src="img/index/galeria3.jpg" alt="Galería 3"></div>
+      </div>
+      <div class="card">
+        <div class="image"><img src="img/index/galeria4.png" alt="Galería 4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="ui container">
+    <h2 class="ui header">Contacto</h2>
+    <form class="ui form">
+      <div class="two fields">
+        <div class="field">
+          <label>Nombre</label>
+          <input type="text" placeholder="Tu nombre">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" placeholder="Tu correo">
+        </div>
+      </div>
+      <div class="field">
+        <label>Mensaje</label>
+        <textarea placeholder="Escribe tu mensaje aquí..."></textarea>
+      </div>
+      <button class="ui purple button" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>FanPage de Scissor Seven</p>
+  </footer>
+
+</body>
+
+</html>
